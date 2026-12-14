@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Write a single-line entry for a make.fun bounty."""
+"""What Your Phone Battery Really Thinks of You.
+
+At 3%, the battery's dying verdict: a refreshed feed at lighthouse
+brightness. Writes the line to entry.txt in MAKEFUN_OUTPUT_DIR or /output.
+"""
 import os
 from pathlib import Path
 
